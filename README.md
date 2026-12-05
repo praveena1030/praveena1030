@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there 👋 I'm Praveena S
 
-<!--
-**praveena1030/praveena1030** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Artificial Intelligence and Data Science Student
 
-Here are some ideas to get you started:
+📍 Coimbatore, Tamil Nadu, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+- 🌱 I am learning Python, Web Development and Data Science.
+- 💡 Interested in Artificial Intelligence and Machine Learning.
+- 🚀 Building projects to improve my technical skills.
+- 🤝 Interested in learning and collaborating on new ideas.
+
+## My Project
+### Back2Owner – College Lost & Found System
+A smart and secure college Lost & Found platform that helps students report lost and found items, view reports, and match items with their owners.
+
+## Technical Skills
+- Python
+- HTML
+- CSS
+- JavaScript
+- Data Science
+
+## Connect With Me
+- 📧 Email: praveena306007@gmail.com
+- 💻 GitHub: https://github.com/praveena1030
+- 🔗 LinkedIn: https://www.linkedin.com/in/praveena-s-3b4902419
+-
